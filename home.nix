@@ -12,6 +12,7 @@
 		alacritty
 		git
 		fresh-editor
+        helix
 	];
 
 	programs.home-manager.enable = true;

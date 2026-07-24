@@ -22,12 +22,12 @@
               "waybar"
           ];
           
-          bind = [
-              "$mod, RETURN, exec, $terminal"
-              "$mod, Q, killactive"
-              "$mod, SHIFT, E, exit"
-              "$mod, D, exec, rofi -show drun"
-          ];
+         bind = [
+            "$mod, RETURN, exec, $terminal"
+            "$mod, Q, killactive"
+            "$mod SHIFT, E, exit"
+            "$mod, D, exec, rofi -show drun"
+        ];
           
           general = {
               gaps_in = 5;
